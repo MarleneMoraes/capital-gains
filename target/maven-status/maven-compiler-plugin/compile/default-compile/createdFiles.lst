@@ -1,0 +1,12 @@
+com\nubank\io\ConsoleHandler$1.class
+com\nubank\model\Wallet.class
+com\nubank\model\enums\OperationType$1.class
+com\nubank\model\Operation.class
+com\nubank\model\Tax.class
+com\nubank\model\enums\OperationType.class
+com\nubank\model\CalculationResult.class
+com\nubank\io\ConsoleHandler.class
+com\nubank\model\enums\OperationType$2.class
+com\nubank\model\OperationResult.class
+com\nubank\service\TaxService.class
+com\nubank\Application.class

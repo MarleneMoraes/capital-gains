@@ -1,0 +1,9 @@
+C:\_workspace\capital-gains\src\main\java\com\nubank\Application.java
+C:\_workspace\capital-gains\src\main\java\com\nubank\io\ConsoleHandler.java
+C:\_workspace\capital-gains\src\main\java\com\nubank\model\CalculationResult.java
+C:\_workspace\capital-gains\src\main\java\com\nubank\model\enums\OperationType.java
+C:\_workspace\capital-gains\src\main\java\com\nubank\model\Operation.java
+C:\_workspace\capital-gains\src\main\java\com\nubank\model\OperationResult.java
+C:\_workspace\capital-gains\src\main\java\com\nubank\model\Tax.java
+C:\_workspace\capital-gains\src\main\java\com\nubank\model\Wallet.java
+C:\_workspace\capital-gains\src\main\java\com\nubank\service\TaxService.java
